@@ -1,17 +1,18 @@
 /**
- * Education segment data.
+ * Education segment data synced from mitulkabirbadhon.me.
  * Add, remove, or update academic degrees, certifications, and coursework here.
  */
 export const EDUCATION_LIST = [
   {
-    id: 'bs-computer-science',
-    degree: 'Bachelor of Science in Computer Science',
-    institution: 'Daffodil International University',
+    id: 'bsc-cse-diu',
+    degree: 'B.Sc. in Computer Science & Engineering',
+    institution: 'Daffodil International University (DIU)',
     location: 'Dhaka, Bangladesh',
-    period: '2023 – 2027',
-    gpa: '3.51 / 4.00',
+    period: '2022 – Current',
+    gpa: '3.52 / 4.00',
+    honors: 'Academic Distinction',
     description:
-      'Focused on software engineering, distributed systems, human-computer interaction, and algorithms. Served as Lead Teaching Assistant for Web Application Architecture.',
+      'Focused on distributed systems, data structures, algorithms, and high-performance software architecture. Led team capstone engineering projects spanning modern web architectures and relational databases.',
     coursework: [
       'Data Structures & Algorithms',
       'Operating Systems',
@@ -22,37 +23,37 @@ export const EDUCATION_LIST = [
     ],
   },
   {
-    id: 'fullstack-certification',
-    degree: 'Web Accessibility & Frontend Architecture Track',
-    institution: 'Open Engineering Institute',
-    location: 'Remote',
-    period: '2024',
-    gpa: 'Distinction',
-    honors: 'Capstone Award Winner',
+    id: 'hsc-dhaka-city-college',
+    degree: 'Higher Secondary Certificate (HSC) — Science',
+    institution: 'Dhaka City College',
+    location: 'Dhaka, Bangladesh',
+    period: '2019 – 2021',
+    gpa: '5.00 / 5.00',
+    honors: 'Top Academic Score',
     description:
-      'Intensive engineering fellowship centered on WCAG 2.2 accessibility standards, browser rendering performance, and pure CSS/React component architecture.',
+      'Extensive foundation in advanced mathematics, physics, and computational logic.',
     coursework: [
-      'Semantic HTML & WAI-ARIA',
-      'Browser Rendering & Performance',
-      'Modern CSS Layout Systems',
-      'State Management Patterns',
+      'Higher Mathematics',
+      'Physics',
+      'Chemistry',
+      'Information & Communication Technology',
     ],
   },
   {
-    id: 'high-school-diploma',
-    degree: 'High School Diploma — STEM Honors',
-    institution: 'Oakridge Science Academy',
-    location: 'San Jose, CA',
-    period: '2018 – 2022',
-    gpa: '4.00 / 4.00',
-    honors: 'Valedictorian, Robotics Club Captain',
+    id: 'ssc-bl-govt-high-school',
+    degree: 'Secondary School Certificate (SSC) — Science',
+    institution: 'B.L Government High School',
+    location: 'Bangladesh',
+    period: '2014 – 2019',
+    gpa: '5.00 / 5.00',
+    honors: 'Graduated with Honors',
     description:
-      'Completed AP Computer Science A, AP Calculus BC, and led the competitive robotics software team to regional finals.',
+      'Initial programming discovery with algorithmic problem solving and foundational STEM coursework.',
     coursework: [
-      'AP Computer Science A',
-      'AP Calculus BC',
-      'AP Physics C',
-      'Discrete Mathematics',
+      'Mathematics',
+      'Higher Mathematics',
+      'Physics',
+      'Chemistry',
     ],
   },
 ];
