@@ -1,76 +1,76 @@
 /**
- * Projects segment data.
+ * Projects segment data synced from mitulkabirbadhon.me.
  * Add, remove, or edit projects and categories here.
  */
 export const PROJECT_CATEGORIES = ['All', 'Web Apps', 'Systems', 'UI/UX'];
 
 export const PROJECT_LIST = [
   {
-    id: 'taskflow-workspace',
-    title: 'TaskFlow Workspace',
+    id: 'chocobliss-coffee-roastery',
+    title: 'Chocobliss Coffee Roastery',
     category: 'Web Apps',
     year: '2026',
     summary:
-      'Collaborative kanban and sprint-planning web application with real-time state synchronization, keyboard shortcuts, and offline persistence.',
+      'Chocobliss Coffee Roastery is a luxury, artisanal digital storefront and operations platform for a specialty coffee roaster and handcrafted chocolate atelier based in Banani, Dhaka. Built with Next.js 14 and Supabase, it combines an immersive scroll-scrubbed hero experience, direct-trade single-origin catalogs, counter pickup ordering, and a role-based back-office atelier management console.',
     highlights: [
-      'Engineered drag-and-drop board columns using native Pointer Events with zero external UI dependencies.',
-      'Reduced initial bundle size by 42% through code-splitting and memoized list rendering.',
-      'Implemented optimistic UI updates with automatic conflict resolution.',
+      'Built an immersive scroll-scrubbed hero experience and direct-trade single-origin product catalogs.',
+      'Implemented counter pickup ordering and a role-based back-office atelier management console with Supabase Row Level Security (RLS).',
+      'Protected endpoints with Upstash Redis rate limiting, Cloudflare Turnstile, Zod validation, and Sentry monitoring.',
     ],
-    technologies: ['React', 'JavaScript', 'CSS Grid', 'WebSockets', 'LocalStorage'],
-    liveUrl: 'https://example.com/taskflow',
-    sourceUrl: 'https://github.com',
+    technologies: ['Next.js 14', 'React 18', 'TypeScript', 'Supabase', 'Upstash Redis', 'Zod'],
+    liveUrl: 'https://coffe-shop-chi-orcin.vercel.app/',
+    sourceUrl: 'https://github.com/mitulkabirbadhon7/coffeShop',
     featured: true,
   },
   {
-    id: 'pulse-metrics-engine',
-    title: 'Pulse Metrics Engine',
-    category: 'Systems',
-    year: '2025',
-    summary:
-      'Lightweight browser-based telemetry dashboard and time-series aggregator designed to visualize API latency percentiles and error budgets.',
-    highlights: [
-      'Built custom SVG sparkline and histogram charts rendered directly in React.',
-      'Designed ring-buffer data structures to stream 10,000+ data points at 60 FPS.',
-      'Added CSV and JSON export pipelines for incident post-mortems.',
-    ],
-    technologies: ['React', 'JavaScript', 'SVG', 'Web Workers', 'REST API'],
-    liveUrl: 'https://example.com/pulse',
-    sourceUrl: 'https://github.com',
-    featured: true,
-  },
-  {
-    id: 'atelier-design-system',
-    title: 'Atelier Design System',
+    id: 'chocobliss-by-tasnim',
+    title: 'Chocobliss by Tasnim',
     category: 'UI/UX',
-    year: '2025',
+    year: '2026',
     summary:
-      'WCAG AA-compliant component library and token architecture built exclusively with semantic HTML, CSS custom properties, and React.',
+      'A premium, artisanal chocolate e-commerce platform featuring a luxury design, a custom 90-frame scroll-linked canvas animation on the homepage, secure user accounts with loyalty points, and a highly protected admin CMS for managing products, orders, and site content.',
     highlights: [
-      'Authored 24 accessible primitives including modals, comboboxes, and form controls.',
-      'Supports automatic light/dark theming via CSS variables with zero runtime style overhead.',
-      'Documented interactive states, keyboard navigation, and contrast ratios.',
+      'Engineered a custom 90-frame scroll-linked HTML Canvas animation driven by requestAnimationFrame.',
+      'Built secure user accounts with loyalty points and an admin CMS for products, orders, and site content.',
+      'Backed by NeonDB (PostgreSQL), Prisma ORM, Supabase Auth, Redux Toolkit, and Upstash Redis.',
     ],
-    technologies: ['React', 'HTML5', 'CSS Variables', 'ARIA', 'JavaScript'],
-    liveUrl: 'https://example.com/atelier',
-    sourceUrl: 'https://github.com',
+    technologies: ['Next.js 14', 'TypeScript', 'HTML Canvas', 'NeonDB', 'Prisma ORM', 'Redux Toolkit'],
+    liveUrl: 'https://chochobliss-tasnim.vercel.app/',
+    sourceUrl: 'https://github.com/mitulkabirbadhon7/Chochobliss_Tasnim',
+    featured: true,
+  },
+  {
+    id: 'clearcut-ai',
+    title: 'Clearcut-ai',
+    category: 'Systems',
+    year: '2026',
+    summary:
+      'ClearCut AI is a browser-based AI background removal tool that creates high-resolution transparent PNG cutouts in one click. Designed for e-commerce sellers, photographers, graphic designers, and developers, it offers a free tier with daily credits, paid plans via bKash, and a public REST API for integration into other apps.',
+    highlights: [
+      'Delivered one-click high-resolution transparent PNG background removal directly in the browser.',
+      'Integrated a free tier with daily credits, paid plans via bKash, and a public REST API for third-party integrations.',
+      'Built complete product pages covering How It Works, Features, Pricing, Developer API, and FAQ.',
+    ],
+    technologies: ['React', 'Next.js', 'TypeScript', 'Vite', 'Node.js', 'Python', 'REST API'],
+    liveUrl: 'https://clearcutai-one.vercel.app/',
+    sourceUrl: 'https://github.com/mitulkabirbadhon7/ClearCut-Ai',
     featured: false,
   },
   {
-    id: 'campus-course-planner',
-    title: 'Campus Course Planner',
+    id: 'unimart-multivendor-ecommerce',
+    title: 'UniMart Multivendor Ecommerce',
     category: 'Web Apps',
-    year: '2024',
+    year: '2026',
     summary:
-      'Interactive degree audit and semester schedule builder helping university students resolve prerequisite chains and time conflicts.',
+      'Full-stack multivendor e-commerce web application built with React + Vite, Redux Toolkit, React Hook Form, Zod, and Axios on the frontend. The backend uses Node.js + Express with a feature/module architecture, PostgreSQL 15+, Redis 7+, and JWT auth (access token + HTTP-only refresh cookie) exposing a versioned REST/JSON API under /api/v1.',
     highlights: [
-      'Implemented directed acyclic graph (DAG) validation for multi-semester prerequisites.',
-      'Built instant search and conflict-detection across 450+ catalog courses.',
-      'Adopted by 300+ students during spring registration.',
+      'Architected a modular Node.js + Express backend exposing a versioned REST/JSON API under /api/v1.',
+      'Implemented JWT authentication with HTTP-only refresh cookies, PostgreSQL 15+, and Redis 7+.',
+      'Built a type-safe frontend with React, Vite, Redux Toolkit, React Hook Form, Zod, and Axios.',
     ],
-    technologies: ['React', 'JavaScript', 'CSS Flexbox', 'Graph Algorithms'],
-    liveUrl: 'https://example.com/planner',
-    sourceUrl: 'https://github.com',
+    technologies: ['React', 'TypeScript', 'PostgreSQL', 'Node.js', 'Express', 'Redis', 'Zod'],
+    liveUrl: 'https://multi-vendor-udv6.vercel.app/',
+    sourceUrl: '',
     featured: false,
   },
 ];

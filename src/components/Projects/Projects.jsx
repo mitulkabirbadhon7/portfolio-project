@@ -100,26 +100,30 @@ export function Projects() {
                 </button>
 
                 <div className="project-card__links">
-                  <a
-                    href={project.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project-card__icon-link"
-                    aria-label={`View source code for ${project.title}`}
-                    title="Source Code"
-                  >
-                    <CodeRepoIcon />
-                  </a>
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project-card__icon-link"
-                    aria-label={`Open live demo for ${project.title}`}
-                    title="Live Demo"
-                  >
-                    <ExternalLinkIcon />
-                  </a>
+                  {project.sourceUrl && (
+                    <a
+                      href={project.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-card__icon-link"
+                      aria-label={`View source code for ${project.title}`}
+                      title="Source Code"
+                    >
+                      <CodeRepoIcon />
+                    </a>
+                  )}
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-card__icon-link"
+                      aria-label={`Open live demo for ${project.title}`}
+                      title="Live Demo"
+                    >
+                      <ExternalLinkIcon />
+                    </a>
+                  )}
                 </div>
               </div>
             </article>
@@ -170,24 +174,28 @@ export function Projects() {
             </ul>
 
             <div className="project-modal__actions">
-              <a
-                href={activeProject.liveUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="btn btn--primary"
-              >
-                <ExternalLinkIcon />
-                <span>Live Demo</span>
-              </a>
-              <a
-                href={activeProject.sourceUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="btn btn--secondary"
-              >
-                <CodeRepoIcon />
-                <span>Source Code</span>
-              </a>
+              {activeProject.liveUrl && (
+                <a
+                  href={activeProject.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn--primary"
+                >
+                  <ExternalLinkIcon />
+                  <span>Live Demo</span>
+                </a>
+              )}
+              {activeProject.sourceUrl && (
+                <a
+                  href={activeProject.sourceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn--secondary"
+                >
+                  <CodeRepoIcon />
+                  <span>Source Code</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
