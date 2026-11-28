@@ -267,7 +267,7 @@ export function Contact() {
                       name="fullName"
                       type="text"
                       autoComplete="name"
-                      placeholder="Jane Doe"
+                      placeholder="Enter your full name"
                       value={formValues.fullName}
                       onChange={handleFieldChange}
                       onBlur={handleFieldBlur}
@@ -304,7 +304,7 @@ export function Contact() {
                       name="email"
                       type="email"
                       autoComplete="email"
-                      placeholder="jane.doe@example.com"
+                      placeholder="Enter your email address"
                       value={formValues.email}
                       onChange={handleFieldChange}
                       onBlur={handleFieldBlur}
@@ -406,7 +406,7 @@ export function Contact() {
                     id="contact-subject"
                     name="subject"
                     type="text"
-                    placeholder="Software Engineering Opportunity / Project Collaboration"
+                    placeholder="Enter your subject"
                     value={formValues.subject}
                     onChange={handleFieldChange}
                     onBlur={handleFieldBlur}
@@ -446,7 +446,7 @@ export function Contact() {
                     name="message"
                     rows={5}
                     maxLength={MAX_MESSAGE_LENGTH}
-                    placeholder="Tell me about your project, timeline, or role..."
+                    placeholder="Enter your message"
                     value={formValues.message}
                     onChange={handleFieldChange}
                     onBlur={handleFieldBlur}
