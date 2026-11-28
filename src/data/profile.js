@@ -29,39 +29,37 @@ export const NAVIGATION_ITEMS = [
 ];
 
 export const CORE_SKILLS = [
-  'HTML5',
-  'CSS3 / Grid / Flexbox',
-  'JavaScript (ES2024)',
-  'React 19',
-  'REST APIs',
-  'Git & CI/CD',
-  'Web Accessibility (ARIA)',
-  'Performance Optimization',
+  'C++',
+  'Python',
+  'NumPy',
+  'Pandas',
+  'JavaScript',
+  'HTML',
+  'CSS',
+  'React (Basic)',
+  'Node.js (Basic)',
+  'Git & GitHub',
 ];
 
 export const SKILL_MATRIX = [
   {
-    category: 'Markup & Styling',
-    technologies: 'HTML5, CSS3, CSS Grid, Flexbox, Custom Properties',
-    proficiency: 'Advanced',
-    experience: '3+ Years',
-  },
-  {
-    category: 'Programming & Frameworks',
-    technologies: 'JavaScript (ES2024), React 19, Hooks, State Management',
-    proficiency: 'Advanced',
-    experience: '2+ Years',
-  },
-  {
-    category: 'Web Standards & A11y',
-    technologies: 'Semantic HTML, WAI-ARIA, Keyboard Navigation, Responsive Design',
+    category: 'Programming Languages',
+    technologies: 'C++, Python, JavaScript',
     proficiency: 'Proficient',
-    experience: '2+ Years',
   },
   {
-    category: 'Tooling & Deployment',
-    technologies: 'Git, GitHub, Vite, REST APIs, Vercel',
+    category: 'Data & Scientific Libraries',
+    technologies: 'NumPy, Pandas',
+    proficiency: 'Intermediate',
+  },
+  {
+    category: 'Frontend Development',
+    technologies: 'HTML, CSS, React (Basic)',
     proficiency: 'Proficient',
-    experience: '2+ Years',
+  },
+  {
+    category: 'Backend & Version Control',
+    technologies: 'Node.js (Basic), Git, GitHub',
+    proficiency: 'Intermediate',
   },
 ];

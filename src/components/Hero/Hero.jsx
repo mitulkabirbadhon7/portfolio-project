@@ -103,8 +103,8 @@ export function Hero({ onNavigate }) {
               Skills &amp; Proficiency Matrix
             </h2>
             <p className="section__subtitle">
-              Structured summary of core web technologies, proficiency levels,
-              and hands-on project experience.
+              Structured summary of core programming languages, libraries, and
+              web technologies.
             </p>
           </header>
 
@@ -113,9 +113,8 @@ export function Hero({ onNavigate }) {
               <thead>
                 <tr>
                   <th scope="col">Domain</th>
-                  <th scope="col">Technologies &amp; Concepts</th>
+                  <th scope="col">Skills &amp; Technologies</th>
                   <th scope="col">Proficiency</th>
-                  <th scope="col">Experience</th>
                 </tr>
               </thead>
               <tbody>
@@ -126,7 +125,6 @@ export function Hero({ onNavigate }) {
                     <td>
                       <span className="skills-table__badge">{row.proficiency}</span>
                     </td>
-                    <td className="skills-table__exp">{row.experience}</td>
                   </tr>
                 ))}
               </tbody>
